@@ -1,0 +1,30 @@
+{
+  "name": "tipflow",
+  "version": "1.0.0",
+  "private": true,
+  "description": "sBTC Social Tipping Hub - Stacks Embedded Wallet Challenge",
+  "workspaces": [
+    "backend/turnkey",
+    "frontend"
+  ],
+  "scripts": {
+    "backend:test": "npm test --workspace=backend/turnkey",
+    "backend:check": "cd backend/turnkey && clarinet check",
+    "frontend:dev": "npm run dev --workspace=frontend",
+    "frontend:build": "npm run build --workspace=frontend"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git@github.com:Josiah-praise/TipFlow.git"
+  },
+  "keywords": [
+    "stacks",
+    "bitcoin",
+    "sbtc",
+    "web3",
+    "tipping",
+    "embedded-wallet"
+  ],
+  "author": "",
+  "license": "MIT"
+}

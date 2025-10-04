@@ -1,0 +1,33 @@
+# Environment variables
+.env
+.env.local
+.env*.local
+
+# Secrets
+*.pem
+*.key
+*mnemonic*
+*seed*
+
+# Dependencies
+node_modules/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+
+# Logs
+*.log
+
+# Backend specific
+backend/turnkey/.cache/
+backend/turnkey/settings/Testnet.toml
+
+# Frontend specific
+frontend/dist/
+frontend/build/
+frontend/.next/
